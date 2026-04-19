@@ -1,13 +1,18 @@
-<<<<<<< HEAD
-# React + Vite
+# DS Mini Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project demonstrates how Data Structures like Stack, Queue, Tree, and HashMap work behind the scenes in a browser, using visualization and animation.
 
-Currently, two official plugins are available:
+## Features
+- Stack Visualizer
+- Queue Visualizer
+- Tree Visualizer
+- HashMap Simulation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-=======
-# DS_Mini_Project
-This Project demonstrates Data Structures used in Browser, how they Work behind the scenes, with Practical Simulation and Animation
->>>>>>> de99f3f3beda2a85d39e912cf979255b1332b704
+## Tech Stack
+- React + Vite
+- JavaScript
+- Tailwind CSS
+
+## How to Run
+npm install  
+npm run dev
